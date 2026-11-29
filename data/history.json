@@ -1,13 +1,7 @@
 {
-  "updated_at": "2026-11-28T11:52:55.536284Z",
+  "updated_at": "2026-11-29T11:47:36.971734Z",
   "history": {
     "tpe-nrt": [
-      {
-        "cheapest_price": 3399,
-        "cheapest_date": "2026-10-29",
-        "dates_found": 92,
-        "scraped_at": "2026-08-26T11:35:15.183847+08:00"
-      },
       {
         "cheapest_price": 3899,
         "cheapest_date": "2026-10-27",
@@ -1081,21 +1075,15 @@
         "cheapest_date": "2027-04-26",
         "dates_found": 181,
         "scraped_at": "2026-11-28T19:11:39.790769+08:00"
+      },
+      {
+        "cheapest_price": 2899,
+        "cheapest_date": "2027-04-26",
+        "dates_found": 181,
+        "scraped_at": "2026-11-29T19:03:27.593028+08:00"
       }
     ],
     "tpe-kix": [
-      {
-        "cheapest_price": 2499,
-        "cheapest_date": "2026-10-20",
-        "dates_found": 92,
-        "scraped_at": "2026-08-27T20:53:51.225638+08:00"
-      },
-      {
-        "cheapest_price": 2499,
-        "cheapest_date": "2026-10-20",
-        "dates_found": 31,
-        "scraped_at": "2026-08-28T22:20:52.896704+08:00"
-      },
       {
         "cheapest_price": 2499,
         "cheapest_date": "2026-10-20",
@@ -2163,6 +2151,18 @@
         "cheapest_date": "2027-02-15",
         "dates_found": 181,
         "scraped_at": "2026-11-28T18:35:18.977949+08:00"
+      },
+      {
+        "cheapest_price": 7684,
+        "cheapest_date": "2026-10-15",
+        "dates_found": 2,
+        "scraped_at": "2026-11-29T18:20:55.133987+08:00"
+      },
+      {
+        "cheapest_price": 2099,
+        "cheapest_date": "2027-02-15",
+        "dates_found": 181,
+        "scraped_at": "2026-11-29T18:31:40.000184+08:00"
       }
     ],
     "tpe-fuk": [
@@ -2180,18 +2180,6 @@
       }
     ],
     "tpe-kmq": [
-      {
-        "cheapest_price": 4499,
-        "cheapest_date": "2026-10-01",
-        "dates_found": 9,
-        "scraped_at": "2026-08-29T17:03:09.556254+08:00"
-      },
-      {
-        "cheapest_price": 4499,
-        "cheapest_date": "2026-10-01",
-        "dates_found": 27,
-        "scraped_at": "2026-08-29T17:12:28.573948+08:00"
-      },
       {
         "cheapest_price": 3899,
         "cheapest_date": "2026-10-01",
@@ -3259,6 +3247,18 @@
         "cheapest_date": "2027-05-27",
         "dates_found": 51,
         "scraped_at": "2026-11-28T18:42:06.809706+08:00"
+      },
+      {
+        "cheapest_price": 12710,
+        "cheapest_date": "2026-10-01",
+        "dates_found": 2,
+        "scraped_at": "2026-11-29T18:22:08.016382+08:00"
+      },
+      {
+        "cheapest_price": 3899,
+        "cheapest_date": "2027-05-27",
+        "dates_found": 57,
+        "scraped_at": "2026-11-29T18:37:20.368582+08:00"
       }
     ],
     "tpe-tak": [
@@ -3276,24 +3276,6 @@
       }
     ],
     "khh-nrt": [
-      {
-        "cheapest_price": 3799,
-        "cheapest_date": "2026-10-06",
-        "dates_found": 185,
-        "scraped_at": "2026-09-25T16:16:23.038265+08:00"
-      },
-      {
-        "cheapest_price": 4399,
-        "cheapest_date": "2026-10-26",
-        "dates_found": 13,
-        "scraped_at": "2026-09-26T15:44:42.342868+08:00"
-      },
-      {
-        "cheapest_price": 3799,
-        "cheapest_date": "2026-10-06",
-        "dates_found": 31,
-        "scraped_at": "2026-09-26T15:46:32.229443+08:00"
-      },
       {
         "cheapest_price": 3799,
         "cheapest_date": "2026-10-06",
@@ -4355,27 +4337,27 @@
         "cheapest_date": "2027-05-02",
         "dates_found": 180,
         "scraped_at": "2026-11-28T19:11:39.792287+08:00"
+      },
+      {
+        "cheapest_price": 8221,
+        "cheapest_date": "2026-10-19",
+        "dates_found": 1,
+        "scraped_at": "2026-11-29T18:28:29.245586+08:00"
+      },
+      {
+        "cheapest_price": 8221,
+        "cheapest_date": "2026-10-15",
+        "dates_found": 1,
+        "scraped_at": "2026-11-29T18:31:39.998569+08:00"
+      },
+      {
+        "cheapest_price": 3399,
+        "cheapest_date": "2027-05-02",
+        "dates_found": 180,
+        "scraped_at": "2026-11-29T19:03:27.594077+08:00"
       }
     ],
     "khh-kix": [
-      {
-        "cheapest_price": 3799,
-        "cheapest_date": "2026-10-26",
-        "dates_found": 14,
-        "scraped_at": "2026-09-25T15:54:03.743728+08:00"
-      },
-      {
-        "cheapest_price": 3299,
-        "cheapest_date": "2027-03-23",
-        "dates_found": 185,
-        "scraped_at": "2026-09-25T15:59:32.241980+08:00"
-      },
-      {
-        "cheapest_price": 3799,
-        "cheapest_date": "2026-10-26",
-        "dates_found": 31,
-        "scraped_at": "2026-09-26T15:40:55.680733+08:00"
-      },
       {
         "cheapest_price": 3799,
         "cheapest_date": "2026-10-26",
@@ -5437,6 +5419,24 @@
         "cheapest_date": "2027-04-26",
         "dates_found": 181,
         "scraped_at": "2026-11-28T18:42:06.811324+08:00"
+      },
+      {
+        "cheapest_price": 8610,
+        "cheapest_date": "2026-10-01",
+        "dates_found": 1,
+        "scraped_at": "2026-11-29T18:22:08.017448+08:00"
+      },
+      {
+        "cheapest_price": 8610,
+        "cheapest_date": "2026-10-16",
+        "dates_found": 1,
+        "scraped_at": "2026-11-29T18:30:51.746379+08:00"
+      },
+      {
+        "cheapest_price": 2899,
+        "cheapest_date": "2027-04-26",
+        "dates_found": 181,
+        "scraped_at": "2026-11-29T18:37:20.369648+08:00"
       }
     ],
     "khh-fuk": [
@@ -5454,24 +5454,6 @@
       }
     ],
     "khh-kmq": [
-      {
-        "cheapest_price": 4299,
-        "cheapest_date": "2026-11-29",
-        "dates_found": 39,
-        "scraped_at": "2026-09-28T16:47:54.339514+08:00"
-      },
-      {
-        "cheapest_price": 4299,
-        "cheapest_date": "2026-11-29",
-        "dates_found": 58,
-        "scraped_at": "2026-09-28T16:57:44.134571+08:00"
-      },
-      {
-        "cheapest_price": 4499,
-        "cheapest_date": "2026-10-22",
-        "dates_found": 7,
-        "scraped_at": "2026-09-29T16:30:03.313388+08:00"
-      },
       {
         "cheapest_price": 4299,
         "cheapest_date": "2026-11-29",
@@ -6533,6 +6515,24 @@
         "cheapest_date": "2027-05-27",
         "dates_found": 53,
         "scraped_at": "2026-11-28T18:49:28.546972+08:00"
+      },
+      {
+        "cheapest_price": 7910,
+        "cheapest_date": "2026-10-01",
+        "dates_found": 2,
+        "scraped_at": "2026-11-29T18:22:08.018496+08:00"
+      },
+      {
+        "cheapest_price": 2899,
+        "cheapest_date": "2026-12-03",
+        "dates_found": 15,
+        "scraped_at": "2026-11-29T18:31:39.997493+08:00"
+      },
+      {
+        "cheapest_price": 3899,
+        "cheapest_date": "2027-05-27",
+        "dates_found": 56,
+        "scraped_at": "2026-11-29T18:43:44.255611+08:00"
       }
     ],
     "khh-tak": [
@@ -6792,18 +6792,6 @@
       }
     },
     "khh-ngo": [
-      {
-        "cheapest_price": 3299,
-        "cheapest_date": "2026-10-28",
-        "dates_found": 46,
-        "scraped_at": "2026-08-29T17:14:28.023838+08:00"
-      },
-      {
-        "cheapest_price": 3299,
-        "cheapest_date": "2026-10-28",
-        "dates_found": 16,
-        "scraped_at": "2026-08-30T16:20:30.471341+08:00"
-      },
       {
         "cheapest_price": 3299,
         "cheapest_date": "2026-10-28",
@@ -7871,21 +7859,21 @@
         "cheapest_date": "2027-05-01",
         "dates_found": 80,
         "scraped_at": "2026-11-28T18:49:28.545734+08:00"
+      },
+      {
+        "cheapest_price": 7910,
+        "cheapest_date": "2026-10-29",
+        "dates_found": 1,
+        "scraped_at": "2026-11-29T18:23:40.291455+08:00"
+      },
+      {
+        "cheapest_price": 4999,
+        "cheapest_date": "2027-05-01",
+        "dates_found": 82,
+        "scraped_at": "2026-11-29T18:43:44.254611+08:00"
       }
     ],
     "tpe-ngo": [
-      {
-        "cheapest_price": 3299,
-        "cheapest_date": "2026-10-01",
-        "dates_found": 91,
-        "scraped_at": "2026-08-29T17:12:28.572493+08:00"
-      },
-      {
-        "cheapest_price": 3299,
-        "cheapest_date": "2026-10-01",
-        "dates_found": 30,
-        "scraped_at": "2026-08-30T16:20:30.472727+08:00"
-      },
       {
         "cheapest_price": 3299,
         "cheapest_date": "2026-10-01",
@@ -8953,6 +8941,18 @@
         "cheapest_date": "2027-05-25",
         "dates_found": 178,
         "scraped_at": "2026-11-28T18:42:06.808165+08:00"
+      },
+      {
+        "cheapest_price": 8940,
+        "cheapest_date": "2026-10-15",
+        "dates_found": 2,
+        "scraped_at": "2026-11-29T18:23:40.292527+08:00"
+      },
+      {
+        "cheapest_price": 2899,
+        "cheapest_date": "2027-05-25",
+        "dates_found": 177,
+        "scraped_at": "2026-11-29T18:37:20.367582+08:00"
       }
     ],
     "tpe-toy": [
@@ -8964,18 +8964,6 @@
       }
     ],
     "ngo-tpe": [
-      {
-        "cheapest_price": 3799,
-        "cheapest_date": "2026-11-11",
-        "dates_found": 30,
-        "scraped_at": "2026-08-30T16:20:30.474399+08:00"
-      },
-      {
-        "cheapest_price": 3799,
-        "cheapest_date": "2026-11-11",
-        "dates_found": 30,
-        "scraped_at": "2026-08-30T16:30:25.225756+08:00"
-      },
       {
         "cheapest_price": 3299,
         "cheapest_date": "2026-11-23",
@@ -10043,21 +10031,21 @@
         "cheapest_date": "2027-05-06",
         "dates_found": 181,
         "scraped_at": "2026-11-28T18:49:28.548450+08:00"
+      },
+      {
+        "cheapest_price": 4299,
+        "cheapest_date": "2026-11-30",
+        "dates_found": 3,
+        "scraped_at": "2026-11-29T18:23:40.293590+08:00"
+      },
+      {
+        "cheapest_price": 2499,
+        "cheapest_date": "2027-05-06",
+        "dates_found": 181,
+        "scraped_at": "2026-11-29T18:43:44.256680+08:00"
       }
     ],
     "ngo-khh": [
-      {
-        "cheapest_price": 5899,
-        "cheapest_date": "2026-11-25",
-        "dates_found": 16,
-        "scraped_at": "2026-08-30T16:21:28.228255+08:00"
-      },
-      {
-        "cheapest_price": 5899,
-        "cheapest_date": "2026-11-25",
-        "dates_found": 16,
-        "scraped_at": "2026-08-30T16:32:18.737468+08:00"
-      },
       {
         "cheapest_price": 5899,
         "cheapest_date": "2026-11-25",
@@ -11125,21 +11113,21 @@
         "cheapest_date": "2027-05-08",
         "dates_found": 79,
         "scraped_at": "2026-11-28T18:56:33.820208+08:00"
+      },
+      {
+        "cheapest_price": 2199,
+        "cheapest_date": "2026-11-30",
+        "dates_found": 3,
+        "scraped_at": "2026-11-29T18:25:14.897974+08:00"
+      },
+      {
+        "cheapest_price": 4299,
+        "cheapest_date": "2027-01-06",
+        "dates_found": 81,
+        "scraped_at": "2026-11-29T18:49:59.989706+08:00"
       }
     ],
     "kmq-tpe": [
-      {
-        "cheapest_price": 3799,
-        "cheapest_date": "2026-11-12",
-        "dates_found": 9,
-        "scraped_at": "2026-08-30T16:21:28.229709+08:00"
-      },
-      {
-        "cheapest_price": 3799,
-        "cheapest_date": "2026-11-12",
-        "dates_found": 9,
-        "scraped_at": "2026-08-30T16:32:18.739037+08:00"
-      },
       {
         "cheapest_price": 3799,
         "cheapest_date": "2026-11-12",
@@ -12207,21 +12195,21 @@
         "cheapest_date": "2027-01-07",
         "dates_found": 55,
         "scraped_at": "2026-11-28T18:56:33.821696+08:00"
+      },
+      {
+        "cheapest_price": 7299,
+        "cheapest_date": "2026-11-29",
+        "dates_found": 3,
+        "scraped_at": "2026-11-29T18:25:14.899184+08:00"
+      },
+      {
+        "cheapest_price": 2499,
+        "cheapest_date": "2027-01-07",
+        "dates_found": 57,
+        "scraped_at": "2026-11-29T18:49:59.990761+08:00"
       }
     ],
     "kmq-khh": [
-      {
-        "cheapest_price": 5299,
-        "cheapest_date": "2026-11-01",
-        "dates_found": 9,
-        "scraped_at": "2026-08-30T16:21:28.231232+08:00"
-      },
-      {
-        "cheapest_price": 5299,
-        "cheapest_date": "2026-11-01",
-        "dates_found": 9,
-        "scraped_at": "2026-08-30T16:32:18.740707+08:00"
-      },
       {
         "cheapest_price": 5299,
         "cheapest_date": "2026-11-01",
@@ -13289,21 +13277,21 @@
         "cheapest_date": "2027-01-07",
         "dates_found": 54,
         "scraped_at": "2026-11-28T18:56:33.823219+08:00"
+      },
+      {
+        "cheapest_price": 2199,
+        "cheapest_date": "2026-11-29",
+        "dates_found": 1,
+        "scraped_at": "2026-11-29T18:25:14.900170+08:00"
+      },
+      {
+        "cheapest_price": 1899,
+        "cheapest_date": "2027-01-07",
+        "dates_found": 56,
+        "scraped_at": "2026-11-29T18:49:59.991729+08:00"
       }
     ],
     "kix-tpe": [
-      {
-        "cheapest_price": 2099,
-        "cheapest_date": "2026-11-13",
-        "dates_found": 30,
-        "scraped_at": "2026-08-30T16:22:25.925794+08:00"
-      },
-      {
-        "cheapest_price": 2099,
-        "cheapest_date": "2026-11-13",
-        "dates_found": 30,
-        "scraped_at": "2026-08-30T16:33:16.881405+08:00"
-      },
       {
         "cheapest_price": 2499,
         "cheapest_date": "2026-11-05",
@@ -14371,21 +14359,21 @@
         "cheapest_date": "2027-01-06",
         "dates_found": 181,
         "scraped_at": "2026-11-28T19:04:03.860012+08:00"
+      },
+      {
+        "cheapest_price": 5799,
+        "cheapest_date": "2026-11-30",
+        "dates_found": 2,
+        "scraped_at": "2026-11-29T18:26:50.690175+08:00"
+      },
+      {
+        "cheapest_price": 2099,
+        "cheapest_date": "2027-01-06",
+        "dates_found": 181,
+        "scraped_at": "2026-11-29T18:56:51.895381+08:00"
       }
     ],
     "kix-khh": [
-      {
-        "cheapest_price": 2899,
-        "cheapest_date": "2026-11-07",
-        "dates_found": 61,
-        "scraped_at": "2026-09-27T16:32:02.249051+08:00"
-      },
-      {
-        "cheapest_price": 2899,
-        "cheapest_date": "2026-11-07",
-        "dates_found": 30,
-        "scraped_at": "2026-09-28T16:45:01.451856+08:00"
-      },
       {
         "cheapest_price": 2499,
         "cheapest_date": "2026-10-20",
@@ -15453,21 +15441,21 @@
         "cheapest_date": "2027-01-10",
         "dates_found": 181,
         "scraped_at": "2026-11-28T19:04:03.861367+08:00"
+      },
+      {
+        "cheapest_price": 3799,
+        "cheapest_date": "2026-11-29",
+        "dates_found": 2,
+        "scraped_at": "2026-11-29T18:26:50.691139+08:00"
+      },
+      {
+        "cheapest_price": 2099,
+        "cheapest_date": "2027-04-23",
+        "dates_found": 181,
+        "scraped_at": "2026-11-29T18:56:51.896364+08:00"
       }
     ],
     "nrt-khh": [
-      {
-        "cheapest_price": 3899,
-        "cheapest_date": "2026-11-07",
-        "dates_found": 30,
-        "scraped_at": "2026-08-30T16:23:26.906665+08:00"
-      },
-      {
-        "cheapest_price": 3899,
-        "cheapest_date": "2026-11-07",
-        "dates_found": 30,
-        "scraped_at": "2026-08-30T16:37:12.609230+08:00"
-      },
       {
         "cheapest_price": 3899,
         "cheapest_date": "2026-11-03",
@@ -16535,21 +16523,21 @@
         "cheapest_date": "2027-04-21",
         "dates_found": 181,
         "scraped_at": "2026-11-28T19:19:11.572570+08:00"
+      },
+      {
+        "cheapest_price": 4399,
+        "cheapest_date": "2026-11-30",
+        "dates_found": 3,
+        "scraped_at": "2026-11-29T18:28:29.248100+08:00"
+      },
+      {
+        "cheapest_price": 2899,
+        "cheapest_date": "2027-04-15",
+        "dates_found": 181,
+        "scraped_at": "2026-11-29T19:08:46.965572+08:00"
       }
     ],
     "nrt-tpe": [
-      {
-        "cheapest_price": 2899,
-        "cheapest_date": "2026-11-11",
-        "dates_found": 30,
-        "scraped_at": "2026-08-30T16:23:26.904914+08:00"
-      },
-      {
-        "cheapest_price": 2899,
-        "cheapest_date": "2026-11-11",
-        "dates_found": 30,
-        "scraped_at": "2026-08-30T16:37:12.607663+08:00"
-      },
       {
         "cheapest_price": 2899,
         "cheapest_date": "2026-11-11",
@@ -17617,21 +17605,21 @@
         "cheapest_date": "2027-05-06",
         "dates_found": 181,
         "scraped_at": "2026-11-28T19:19:11.571242+08:00"
+      },
+      {
+        "cheapest_price": 3899,
+        "cheapest_date": "2026-11-30",
+        "dates_found": 2,
+        "scraped_at": "2026-11-29T18:28:29.246661+08:00"
+      },
+      {
+        "cheapest_price": 2599,
+        "cheapest_date": "2027-05-07",
+        "dates_found": 181,
+        "scraped_at": "2026-11-29T19:08:46.964497+08:00"
       }
     ],
     "tpe-sdj": [
-      {
-        "cheapest_price": 4599,
-        "cheapest_date": "2026-10-04",
-        "dates_found": 39,
-        "scraped_at": "2026-08-26T11:33:15.944309+08:00"
-      },
-      {
-        "cheapest_price": 6699,
-        "cheapest_date": "2026-10-20",
-        "dates_found": 5,
-        "scraped_at": "2026-08-27T20:52:51.180244+08:00"
-      },
       {
         "cheapest_price": 4599,
         "cheapest_date": "2026-10-04",
@@ -18699,21 +18687,21 @@
         "cheapest_date": "2027-05-02",
         "dates_found": 76,
         "scraped_at": "2026-11-28T19:04:03.862893+08:00"
+      },
+      {
+        "cheapest_price": 12732,
+        "cheapest_date": "2026-10-19",
+        "dates_found": 1,
+        "scraped_at": "2026-11-29T18:30:07.346521+08:00"
+      },
+      {
+        "cheapest_price": 3499,
+        "cheapest_date": "2027-05-11",
+        "dates_found": 81,
+        "scraped_at": "2026-11-29T18:56:51.897413+08:00"
       }
     ],
     "khh-sdj": [
-      {
-        "cheapest_price": 4999,
-        "cheapest_date": "2026-11-30",
-        "dates_found": 43,
-        "scraped_at": "2026-08-25T11:29:25.644536+08:00"
-      },
-      {
-        "cheapest_price": 8199,
-        "cheapest_date": "2026-10-31",
-        "dates_found": 4,
-        "scraped_at": "2026-08-26T11:23:47.117108+08:00"
-      },
       {
         "cheapest_price": 4999,
         "cheapest_date": "2026-11-30",
@@ -19781,15 +19769,21 @@
         "cheapest_date": "2027-05-03",
         "dates_found": 81,
         "scraped_at": "2026-11-28T19:11:39.789253+08:00"
+      },
+      {
+        "cheapest_price": 14555,
+        "cheapest_date": "2026-10-19",
+        "dates_found": 1,
+        "scraped_at": "2026-11-29T18:30:07.347574+08:00"
+      },
+      {
+        "cheapest_price": 3999,
+        "cheapest_date": "2027-05-03",
+        "dates_found": 87,
+        "scraped_at": "2026-11-29T19:03:27.591969+08:00"
       }
     ],
     "sdj-khh": [
-      {
-        "cheapest_price": 9299,
-        "cheapest_date": "2026-11-04",
-        "dates_found": 4,
-        "scraped_at": "2026-08-26T11:23:47.118639+08:00"
-      },
       {
         "cheapest_price": 5699,
         "cheapest_date": "2026-11-18",
@@ -20863,6 +20857,12 @@
         "cheapest_date": "2027-05-08",
         "dates_found": 80,
         "scraped_at": "2026-11-28T19:19:11.574191+08:00"
+      },
+      {
+        "cheapest_price": 3999,
+        "cheapest_date": "2027-05-08",
+        "dates_found": 83,
+        "scraped_at": "2026-11-29T19:08:46.967131+08:00"
       }
     ],
     "sdj-tpe": [
@@ -22577,6 +22577,12 @@
         "cheapest_date": "2027-02-15",
         "dates_found": 78,
         "scraped_at": "2026-11-28T19:26:50.135996+08:00"
+      },
+      {
+        "cheapest_price": 2899,
+        "cheapest_date": "2027-02-15",
+        "dates_found": 78,
+        "scraped_at": "2026-11-29T19:16:05.212781+08:00"
       }
     ],
     "khh-kmj": [
@@ -23373,6 +23379,12 @@
         "cheapest_date": "2027-01-15",
         "dates_found": 7,
         "scraped_at": "2026-11-28T19:26:50.137370+08:00"
+      },
+      {
+        "cheapest_price": 26772,
+        "cheapest_date": "2027-01-01",
+        "dates_found": 3,
+        "scraped_at": "2026-11-29T19:16:05.213837+08:00"
       }
     ],
     "prg-tpe": [
@@ -24145,6 +24157,12 @@
         "cheapest_date": "2027-02-12",
         "dates_found": 5,
         "scraped_at": "2026-11-28T19:26:50.138964+08:00"
+      },
+      {
+        "cheapest_price": 26105,
+        "cheapest_date": "2027-01-01",
+        "dates_found": 8,
+        "scraped_at": "2026-11-29T19:16:05.215430+08:00"
       }
     ],
     "tpe-fco": [
@@ -24867,6 +24885,12 @@
         "cheapest_date": "2027-02-26",
         "dates_found": 6,
         "scraped_at": "2026-11-28T19:32:56.664768+08:00"
+      },
+      {
+        "cheapest_price": 24541,
+        "cheapest_date": "2027-02-26",
+        "dates_found": 6,
+        "scraped_at": "2026-11-29T19:22:44.232440+08:00"
       }
     ],
     "tpe-fra": [
@@ -25589,6 +25613,12 @@
         "cheapest_date": "2027-01-01",
         "dates_found": 8,
         "scraped_at": "2026-11-28T19:32:56.666330+08:00"
+      },
+      {
+        "cheapest_price": 21680,
+        "cheapest_date": "2027-01-01",
+        "dates_found": 4,
+        "scraped_at": "2026-11-29T19:22:44.233667+08:00"
       }
     ],
     "tpe-bkk": [
@@ -26245,6 +26275,12 @@
         "cheapest_date": "2026-11-21",
         "dates_found": 1,
         "scraped_at": "2026-11-27T18:50:34.019048+08:00"
+      },
+      {
+        "cheapest_price": 9194,
+        "cheapest_date": "2026-11-21",
+        "dates_found": 1,
+        "scraped_at": "2026-11-29T18:20:55.131349+08:00"
       }
     ],
     "tpe-vie": [
@@ -26949,6 +26985,12 @@
         "cheapest_date": "2027-01-29",
         "dates_found": 9,
         "scraped_at": "2026-11-28T19:32:56.667914+08:00"
+      },
+      {
+        "cheapest_price": 24528,
+        "cheapest_date": "2027-03-12",
+        "dates_found": 5,
+        "scraped_at": "2026-11-29T19:22:44.234704+08:00"
       }
     ],
     "tpe-ams": [
@@ -27617,6 +27659,12 @@
         "cheapest_date": "2027-01-01",
         "dates_found": 8,
         "scraped_at": "2026-11-28T19:38:35.286511+08:00"
+      },
+      {
+        "cheapest_price": 23999,
+        "cheapest_date": "2027-01-01",
+        "dates_found": 5,
+        "scraped_at": "2026-11-29T19:29:08.264911+08:00"
       }
     ],
     "khh-icn": [
@@ -29645,6 +29693,12 @@
         "cheapest_date": "2027-01-01",
         "dates_found": 25,
         "scraped_at": "2026-11-28T19:38:35.287991+08:00"
+      },
+      {
+        "cheapest_price": 7398,
+        "cheapest_date": "2027-04-23",
+        "dates_found": 18,
+        "scraped_at": "2026-11-29T19:29:08.265951+08:00"
       }
     ],
     "khh-toy": [
@@ -30983,6 +31037,12 @@
         "cheapest_date": "2027-09-07",
         "dates_found": 152,
         "scraped_at": "2026-11-28T19:38:35.289391+08:00"
+      },
+      {
+        "cheapest_price": 5799,
+        "cheapest_date": "2027-09-07",
+        "dates_found": 147,
+        "scraped_at": "2026-11-29T19:29:08.267009+08:00"
       }
     ],
     "tpe-cts": [
@@ -31561,6 +31621,12 @@
         "cheapest_date": "2027-04-26",
         "dates_found": 273,
         "scraped_at": "2026-11-28T19:45:12.186246+08:00"
+      },
+      {
+        "cheapest_price": 3899,
+        "cheapest_date": "2027-04-26",
+        "dates_found": 272,
+        "scraped_at": "2026-11-29T19:37:21.629659+08:00"
       }
     ],
     "cts-tpe": [
@@ -32133,6 +32199,12 @@
         "cheapest_date": "2027-05-07",
         "dates_found": 181,
         "scraped_at": "2026-11-28T19:45:12.187907+08:00"
+      },
+      {
+        "cheapest_price": 3299,
+        "cheapest_date": "2027-06-04",
+        "dates_found": 181,
+        "scraped_at": "2026-11-29T19:37:21.630794+08:00"
       }
     ],
     "tpe-hkd": [
@@ -32681,6 +32753,12 @@
         "cheapest_date": "2027-05-21",
         "dates_found": 147,
         "scraped_at": "2026-11-28T19:45:12.189525+08:00"
+      },
+      {
+        "cheapest_price": 5299,
+        "cheapest_date": "2027-05-21",
+        "dates_found": 147,
+        "scraped_at": "2026-11-29T19:37:21.631818+08:00"
       }
     ]
   }
