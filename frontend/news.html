@@ -12,132 +12,58 @@
           if (_t) document.documentElement.setAttribute('data-theme', _t);
     } catch (e) {}
       </script>
-  <style>
-  :root, [data-theme=sky] {
-    --bg: #f0f4f8;
-    --card: #ffffff;
-    --border: #e2e8f0;
-    --text: #1a202c;
-    --muted: #64748b;
-    --primary: #4A6CF7;
-    --new: #D97706;
-  }
-[data-theme=mint] { --primary: #10B981; }
-    [data-theme=warm] { --primary: #F59E0B; }
-    [data-theme=dark] {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --border: #334155;
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --primary: #818CF8;
-      --new: #FBBF24;
-    }
-    [data-theme=dark] .badge { background: rgba(129, 140, 248, 0.18); }
-    [data-theme=dark] .badge.new { background: rgba(251, 191, 36, 0.16); }
-    * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
-    background: var(--bg);
-    color: var(--text);
-  }
-  header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 16px 24px;
-    background: var(--card);
-    border-bottom: 1px solid var(--border);
-  }
-  header h1 {
-    font-size: 18px;
-    margin: 0;
-  }
-  header a {
-    color: var(--primary);
-    text-decoration: none;
-    font-size: 14px;
-  }
-  main {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 24px;
-  }
-  .toolbar {
-    display: flex;
-    gap: 12px;
-    align-items: center;
-    margin-bottom: 16px;
-    flex-wrap: wrap;
-  }
-  select {
-    background: var(--card);
-    color: var(--text);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 6px 10px;
-  }
-  .updated {
-    color: var(--muted);
-    font-size: 13px;
-  }
-  .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 16px 18px;
-    margin-bottom: 12px;
-    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
-  }
-  .card-top {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 6px;
-  }
-  .badge {
-    font-size: 12px;
-    padding: 2px 8px;
-    border-radius: 999px;
-    background: rgba(74, 108, 247, 0.12);
-    color: var(--primary);
-  }
-  .badge.new {
-    background: rgba(217, 119, 6, 0.14);
-    color: var(--new);
-  }
-  .date {
-    color: var(--muted);
-    font-size: 13px;
-  }
-  .title a {
-    color: var(--text);
-    text-decoration: none;
-    font-size: 15px;
-    line-height: 1.5;
-  }
-  .title a:hover {
-    color: var(--primary);
-    text-decoration: underline;
-  }
-  .empty {
-    color: var(--muted);
-    text-align: center;
-    padding: 48px 0;
-  }
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@500;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+:root,[data-theme=sky]{--primary:#3B5BFD;--primary-2:#7C4DFF;--primary-rgb:59,91,253;--bg:#F3F5FA;--card:#fff;--surface-2:#F7F8FC;--border:#E3E8F1;--text:#121A2C;--muted:#5B6782;--muted-2:#94A0B8;--new:#E8890C;--new-rgb:232,137,12;--shadow:0 1px 2px rgba(18,26,44,.04),0 6px 20px -6px rgba(18,26,44,.10);color-scheme:light}
+[data-theme=mint]{--primary:#0E9F76;--primary-2:#0284C7;--primary-rgb:14,159,118}
+[data-theme=warm]{--primary:#EA7A0A;--primary-2:#E5484D;--primary-rgb:234,122,10}
+[data-theme=dark]{--primary:#8EA2FF;--primary-2:#B892FF;--primary-rgb:142,162,255;--bg:#0A0F1E;--card:#111A2E;--surface-2:#162038;--border:#24304B;--text:#E8EDF8;--muted:#9AA7C3;--muted-2:#6A7896;--new:#FFB547;--new-rgb:255,181,71;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -8px rgba(0,0,0,.5);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans TC','Noto Sans CJK TC','PingFang TC','Microsoft JhengHei',-apple-system,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;min-height:100vh}
+header{position:relative;overflow:hidden;color:#fff;padding:20px max(16px,calc((100vw - 760px)/2)) 72px;
+  background:radial-gradient(700px 300px at 90% -20%,rgba(255,255,255,.22),transparent 60%),linear-gradient(120deg,var(--primary),var(--primary-2))}
+[data-theme=dark] header{background:radial-gradient(700px 300px at 90% -20%,rgba(142,162,255,.28),transparent 60%),linear-gradient(120deg,#151F42,#1E1745);border-bottom:1px solid var(--border)}
+header::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.2) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:linear-gradient(100deg,transparent 30%,#000 80%);mask-image:linear-gradient(100deg,transparent 30%,#000 80%)}
+header > *{position:relative}
+header a{display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-size:14px;font-weight:500;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);padding:7px 14px;border-radius:999px;backdrop-filter:blur(6px);transition:background .15s}
+header a:hover{background:rgba(255,255,255,.25)}
+header h1{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:900;letter-spacing:-.02em;margin:28px 0 6px}
+header p{margin:0;color:rgba(255,255,255,.85);font-size:15px}
+main{max-width:760px;margin:-44px auto 0;padding:0 16px 48px;position:relative}
+.toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow)}
+.sel{position:relative;display:inline-flex}
+.sel::after{content:"";position:absolute;right:13px;top:50%;width:6px;height:6px;border-right:1.5px solid var(--muted-2);border-bottom:1.5px solid var(--muted-2);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+select{appearance:none;-webkit-appearance:none;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:10px;height:38px;padding:0 34px 0 12px;font-size:14px;font-family:inherit;cursor:pointer;outline:none}
+select:focus{border-color:var(--primary)}
+.updated{color:var(--muted);font-size:13px;font-family:'Outfit','Noto Sans TC',sans-serif}
+.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px 16px 20px;margin-bottom:10px;box-shadow:var(--shadow);transition:transform .15s,border-color .15s;animation:fadeIn .4s ease both;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--primary);opacity:0;transition:opacity .15s}
+.card:hover{transform:translateY(-2px);border-color:rgba(var(--primary-rgb),.35)}
+.card:hover::before{opacity:1}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.card-top{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.badge{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:rgba(var(--primary-rgb),.12);color:var(--primary)}
+.badge.new{background:rgba(var(--new-rgb),.14);color:var(--new);font-family:'Outfit',sans-serif;letter-spacing:.06em}
+.date{color:var(--muted-2);font-size:13px;margin-left:auto;font-family:'Outfit','Noto Sans TC',sans-serif}
+.title a{color:var(--text);text-decoration:none;font-size:16px;font-weight:500;line-height:1.6}
+.title a:hover{color:var(--primary)}
+.empty{color:var(--muted);text-align:center;padding:56px 16px;background:var(--card);border:1px dashed var(--border);border-radius:16px}
+@media (max-width:600px){header{padding-bottom:64px}.toolbar{flex-direction:column;align-items:stretch}.sel,select{width:100%}.title a{font-size:15px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <header>
-  <h1>✈️ 新航線公告</h1>
   <a href="./index.html">← 回到機票雷達</a>
+  <h1>新航線公告</h1>
+  <p>各航空公司最新開航、加班機與航線異動消息</p>
 </header>
 <main>
   <div class="toolbar">
-    <select id="airlineFilter">
+    <span class="sel"><select id="airlineFilter" aria-label="航空公司">
       <option value="">所有航空公司</option>
-    </select>
+    </select></span>
     <span class="updated" id="updatedAt"></span>
   </div>
   <div id="list"></div>
