@@ -5,30 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>新航線公告 - 機票雷達 FareRadar</title>
 <script>
-    // Apply the theme picked on the main page (localStorage key shared with index.html)
-    // before first paint, so this page never flashes light mode when the app is dark.
-    try {
-          var _t = localStorage.getItem('fareradar_theme');
-          if (_t) document.documentElement.setAttribute('data-theme', _t);
-    } catch (e) {}
-      </script>
+/* 與首頁共用 fareradar_theme：淺色（預設）／深色；跨站帶 ?theme= 時沿用 */
+(function(){try{var q=new URLSearchParams(location.search),p=q.get('theme');if(p==='dark'||p==='light'){localStorage.setItem('fareradar_theme',p);q.delete('theme');history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);}if(localStorage.getItem('fareradar_theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();
+</script>
+<meta name="theme-color" content="#1B3350">
+<link rel="stylesheet" href="suite.css">
+<script src="suite.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@500;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Outfit:wght@500;600;700&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
 <style>
-:root,[data-theme=sky]{--primary:#3B5BFD;--primary-2:#7C4DFF;--primary-rgb:59,91,253;--bg:#F3F5FA;--card:#fff;--surface-2:#F7F8FC;--border:#E3E8F1;--text:#121A2C;--muted:#5B6782;--muted-2:#94A0B8;--new:#E8890C;--new-rgb:232,137,12;--shadow:0 1px 2px rgba(18,26,44,.04),0 6px 20px -6px rgba(18,26,44,.10);color-scheme:light}
-[data-theme=mint]{--primary:#0E9F76;--primary-2:#0284C7;--primary-rgb:14,159,118}
-[data-theme=warm]{--primary:#EA7A0A;--primary-2:#E5484D;--primary-rgb:234,122,10}
-[data-theme=dark]{--primary:#8EA2FF;--primary-2:#B892FF;--primary-rgb:142,162,255;--bg:#0A0F1E;--card:#111A2E;--surface-2:#162038;--border:#24304B;--text:#E8EDF8;--muted:#9AA7C3;--muted-2:#6A7896;--new:#FFB547;--new-rgb:255,181,71;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -8px rgba(0,0,0,.5);color-scheme:dark}
+:root{--primary:#2B4C6F;--primary-2:#16304D;--primary-rgb:43,76,111;--bg:#F7F3EB;--card:#FFFDF9;--surface-2:#FBF8F2;--border:#E3D9C6;--text:#16222B;--muted:#4E5D66;--muted-2:#8A969C;--new:#C23B2C;--new-rgb:194,59,44;--shadow:0 1px 2px rgba(22,34,43,.05),0 12px 32px -14px rgba(22,34,43,.22);color-scheme:light}
+[data-theme=dark]{--primary:#8EB6DE;--primary-2:#6E9CC9;--primary-rgb:142,182,222;--bg:#0C1620;--card:#121E2A;--surface-2:#172636;--border:#26384A;--text:#ECE6DA;--muted:#B2BCC3;--muted-2:#7F8B93;--new:#F08A78;--new-rgb:240,138,120;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -8px rgba(0,0,0,.5);color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;font-family:'Noto Sans TC','Noto Sans CJK TC','PingFang TC','Microsoft JhengHei',-apple-system,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;min-height:100vh}
 header{position:relative;overflow:hidden;color:#fff;padding:20px max(16px,calc((100vw - 760px)/2)) 72px;
-  background:radial-gradient(700px 300px at 90% -20%,rgba(255,255,255,.22),transparent 60%),linear-gradient(120deg,var(--primary),var(--primary-2))}
-[data-theme=dark] header{background:radial-gradient(700px 300px at 90% -20%,rgba(142,162,255,.28),transparent 60%),linear-gradient(120deg,#151F42,#1E1745);border-bottom:1px solid var(--border)}
+  background:radial-gradient(700px 320px at 90% -10%,rgba(224,85,63,.20),transparent 60%),linear-gradient(160deg,#0F2238 0%,#16304D 45%,#2B4C6F 100%)}
+[data-theme=dark] header{background:radial-gradient(700px 300px at 90% -10%,rgba(224,85,63,.14),transparent 60%),linear-gradient(160deg,#08121C,#0F2238 55%,#16304D);border-bottom:1px solid var(--border)}
 header::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.2) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:linear-gradient(100deg,transparent 30%,#000 80%);mask-image:linear-gradient(100deg,transparent 30%,#000 80%)}
 header > *{position:relative}
 header a{display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-size:14px;font-weight:500;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);padding:7px 14px;border-radius:999px;backdrop-filter:blur(6px);transition:background .15s}
 header a:hover{background:rgba(255,255,255,.25)}
-header h1{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:900;letter-spacing:-.02em;margin:28px 0 6px}
+header h1{font-family:'Noto Serif TC','Noto Serif CJK TC',serif;font-size:clamp(1.6rem,4vw,2.2rem);font-weight:900;letter-spacing:.04em;margin:28px 0 6px}
 header p{margin:0;color:rgba(255,255,255,.85);font-size:15px}
 main{max-width:760px;margin:-44px auto 0;padding:0 16px 48px;position:relative}
 .toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow)}
@@ -54,6 +51,7 @@ select:focus{border-color:var(--primary)}
 </style>
 </head>
 <body>
+<nav class="tsuite" aria-label="旅途工具：切換網站"><div class="tsuite-in"><span class="tsuite-label"><b></b>TRAVEL SUITE</span><a href="https://flights-276.pages.dev/" aria-current="page"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5Z"/></svg><span>機票雷達</span></a><a href="https://jptour.pages.dev/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20 9 9.5c.8-1.2 1.5-1.5 3-1.5s2.2.3 3 1.5L22 20Z"/><path d="M8.2 11 10 12.5l2-1.5 2 1.5 1.8-1.5"/></svg><span>日本旅遊情報</span></a><a href="https://jpstay.pages.dev/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="2"/></svg><span>旅宿比價</span></a></div></nav>
 <header>
   <a href="./index.html">← 回到機票雷達</a>
   <h1>新航線公告</h1>
