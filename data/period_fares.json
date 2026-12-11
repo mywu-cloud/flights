@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:47:47.437533Z",
+  "updated_at": "2026-12-11T18:56:09.017770Z",
   "period_fares": {
     "tpe-ngo-2026-11-上旬": {
       "period_id": "tpe-ngo-2026-11-上旬",
@@ -404,27 +404,32 @@
       "choices": [
         {
           "airline": "台灣虎航",
-          "price": 11714,
+          "price": 11126,
           "stops": null
         },
         {
           "airline": "長榮航空",
-          "price": 15771,
+          "price": 15297,
           "stops": null
         },
         {
           "airline": "星宇航空",
-          "price": 16630,
+          "price": 16159,
           "stops": null
         },
         {
-          "airline": "全日空航空",
-          "price": 22102,
+          "airline": "日本航空",
+          "price": 22149,
           "stops": 1
         },
         {
-          "airline": "日本航空",
-          "price": 25771,
+          "airline": "全日空航空",
+          "price": 37984,
+          "stops": 1
+        },
+        {
+          "airline": "IBEX 航空",
+          "price": 58450,
           "stops": 1
         }
       ]
@@ -985,7 +990,7 @@
       "best_date": "2027-03-26",
       "choices": [
         {
-          "airline": "酷航",
+          "airline": "台灣虎航",
           "price": 4399
         }
       ]
