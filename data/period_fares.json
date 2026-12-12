@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T18:56:09.017770Z",
+  "updated_at": "2026-12-12T17:44:03.647614Z",
   "period_fares": {
     "tpe-ngo-2026-11-上旬": {
       "period_id": "tpe-ngo-2026-11-上旬",
@@ -419,7 +419,7 @@
         },
         {
           "airline": "日本航空",
-          "price": 22149,
+          "price": 27179,
           "stops": 1
         },
         {
@@ -948,7 +948,7 @@
       "origin": "KHH",
       "destination": "NRT",
       "label": "5月上旬",
-      "best_date": "2027-05-02",
+      "best_date": "2027-05-01",
       "choices": [
         {
           "airline": "台灣虎航",
