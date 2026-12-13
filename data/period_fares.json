@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:44:03.647614Z",
+  "updated_at": "2026-12-13T16:52:00.181179Z",
   "period_fares": {
     "tpe-ngo-2026-11-上旬": {
       "period_id": "tpe-ngo-2026-11-上旬",
@@ -948,7 +948,7 @@
       "origin": "KHH",
       "destination": "NRT",
       "label": "5月上旬",
-      "best_date": "2027-05-01",
+      "best_date": "2027-05-02",
       "choices": [
         {
           "airline": "台灣虎航",
