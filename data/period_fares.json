@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:37:27.475067Z",
+  "updated_at": "2026-12-15T22:54:36.110822Z",
   "period_fares": {
     "tpe-ngo-2026-11-上旬": {
       "period_id": "tpe-ngo-2026-11-上旬",
@@ -953,7 +953,7 @@
       "origin": "KHH",
       "destination": "NRT",
       "label": "5月上旬",
-      "best_date": "2027-05-01",
+      "best_date": "2027-05-02",
       "choices": [
         {
           "airline": "台灣虎航",
@@ -979,7 +979,7 @@
       "origin": "KHH",
       "destination": "KIX",
       "label": "3月下旬",
-      "best_date": "2027-03-21",
+      "best_date": "2027-03-22",
       "choices": [
         {
           "airline": "台灣虎航",
@@ -1005,11 +1005,11 @@
       "origin": "KHH",
       "destination": "NRT",
       "label": "3月下旬",
-      "best_date": "2027-03-21",
+      "best_date": "2027-03-22",
       "choices": [
         {
           "airline": "Unknown",
-          "price": 5399
+          "price": 4899
         }
       ]
     },
@@ -1031,7 +1031,7 @@
       "origin": "TPE",
       "destination": "NGO",
       "label": "3月下旬",
-      "best_date": "2027-03-23",
+      "best_date": "2027-03-21",
       "choices": [
         {
           "airline": "Unknown",
